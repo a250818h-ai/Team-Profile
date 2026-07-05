@@ -1,0 +1,65 @@
+/* --- ページ全体の基本設定 --- */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #aacbf4c9; /* 背景色をここに移動 */
+}
+
+/* --- タイトルパネル（中央配置に変更） --- */
+#title-panel {
+    margin: 40px auto 20px; /* 浮かすのをやめて、画面の左右中央に配置 */
+    background: rgba(10, 20, 35, 0.88);
+    color: rgb(151, 194, 212);
+    padding: 18px 22px;
+    border-radius: 16px;
+    width: 400px;
+    max-width: 90%; /* スマホなどで画面が狭くてもはみ出さないお守り */
+    box-shadow: 0 8px 30px rgba(42, 58, 240, 0.35);
+    text-align: center; /* ★中身のテキストを真ん中に寄せる */
+}
+
+/* --- メンバー1人分の枠組み --- */
+.member-profile {
+    max-width: 1000px;
+    margin: 140px auto 60px; /* タイトルパネルと被らないよう上部を広めに空ける */
+    padding: 20px;
+}
+
+/* --- メンバー名 --- */
+.custom-text {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+/* --- 写真エリア --- */
+.photo-container {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end; 
+    width: 100%;
+    margin-bottom: 40px;
+}
+.new_photo {
+    grid-column: 2;
+    width: 300px;
+    max-width: 100%; /* スマホなどではみ出さないための処理 */
+    border: 5px solid rgb(1, 170, 255);
+}
+
+/* --- 自己紹介エリア --- */
+.profile1 {
+    max-width: 600px;
+    margin: 0 auto 50px;
+    font-size: 30px;
+    line-height: 1.8;
+    text-align: center;
+}
+.anime-title {
+    font-family: "cursive", serif;
+    color: #1dd37b;
+    font-weight: bold;
+}
