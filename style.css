@@ -7,7 +7,6 @@ html, body {
     background-color: #aacbf4c9; /* 背景色をここに移動 */
 }
 
-/* --- タイトルパネル（中央配置に変更） --- */
 #title-panel {
     margin: 40px auto 20px; /* 浮かすのをやめて、画面の左右中央に配置 */
     background: rgba(10, 20, 35, 0.88);
@@ -27,7 +26,6 @@ html, body {
     padding: 20px;
 }
 
-/* --- メンバー名 --- */
 .custom-text {
     text-align: center;
     font-size: 40px;
@@ -35,7 +33,6 @@ html, body {
     margin-bottom: 40px;
 }
 
-/* --- 写真エリア --- */
 .photo-container {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
